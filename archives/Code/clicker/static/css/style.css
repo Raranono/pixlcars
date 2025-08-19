@@ -1,0 +1,59 @@
+.scores {
+    text-align: center;
+    font-size: large;
+}
+
+img {
+    height: 201px;
+    width: 77px;
+    float: right;
+    transition: all .2s ease-in-out;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+img:active {
+    transform: scale(0.9)
+}
+
+.buyButtons {
+    background-color: rgb(63, 63, 63);
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 3px 10px 10px 10px;
+    transition: all .2s ease-in-out;
+    margin-top: 5px;
+}
+
+.buyButtons:hover {
+    transform: scale(1.03);
+}
+
+.buyButtons:disabled {
+    background-color: rgb(63, 63, 63);
+    opacity: 30%;
+}
+
+.buyButtons:disabled:hover {
+    transform: scale(1);
+}
+
+.buyButtons::after {
+    content: " \2022";
+    font-size: 1.5em;
+    color: grey;
+}
+
+.buyButtons:active::after {
+    color: lightgreen;
+}
+
+.buyButtons:disabled:active::after {
+    color: grey;
+}

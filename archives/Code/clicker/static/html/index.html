@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../img/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="../img/favicon-16x16.png" sizes="16x16" />
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Pixlcars clicker</title>
+</head>
+<body>
+    <div class="scores">
+        <p><span id="scoreDisplay">0</span> miles</p>
+        <p><span id="scorePerSecondDisplay">0</span> miles per second (mps)</p>
+    </div>
+    <img src="../img/throttle.jpg" alt="Click here !" id="throttle">
+
+    <div class="modifiersShop">
+        <button id="cruiseControlBuy" class="buyButtons" disabled>Cruise control (1 mps) [<span id="cruiseControlCost"></span>] - <span id="cruiseControlOwned">0</span></button> <br>
+        <button id="weightReductionBuy" class="buyButtons" disabled>Weight reduction (5 mps) [<span id="weightReductionCost"></span>] - <span id="weightReductionOwned">0</span></button> <br>
+    </div>
+
+    <script src="../scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>My Dream Garage</title>
+</head>
+<header>
+    <div id="navbar">
+        <a href="">Home</a>
+        <a href=""></a>
+        <a href="">Contact us</a>
+        <a href="">My Garage</a>
+    </div>
+</header>
+<body>
+    <h1>Welcome to My Dream Garage</h1>
+    <p id="presentation">Choose a number of cars, a price limit and start building your dream garage</p>
+
+    <form action="">
+        <fieldset id="settings">
+            <legend>Settings</legend>
+            <label hidden for="numberChoice">Number of cars</label>
+            <select name="numberChoice" id="numberChoice">
+                <option selected disabled value="0">-- Select a number of cars --</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+
+            <label hidden for="priceChoice">Price limit</label>
+            <select name="priceChoice" id="priceChoice">
+                <option selected disabled value="0">-- Select a price limit --</option>
+                <option value="50000">50 000$</option>
+                <option value="100000">100 000$</option>
+                <option value="150000">150 000$</option>
+                <option value="200000">200 000$</option>
+            </select>
+        </fieldset>
+
+        <fieldset id="carChoice">
+            <legend>Pick your cars</legend>
+
+            <label hidden for="1">Car n°1</label>
+            <select name="1" id="1">
+                <option selected disabled value="0">-- Car n°1 --</option>
+                <option value="chiron">Bugatti Chiron - $2M</option>
+                <option value="divo">Bugatti Divo - $5M</option>
+                <option value="lavoiturenoire">Bugatti La Voiture Noire - $15M</option>
+                <option value="mistral">Bugatti Mistral - $8M</option>
+            </select>
+
+            <label hidden for="2">Car n°2</label>
+            <select name="2" id="2">
+                <option selected disabled value="0">-- Car n°2 --</option>
+                <option value="chiron">Bugatti Chiron - $2M</option>
+                <option value="divo">Bugatti Divo - $5M</option>
+                <option value="lavoiturenoire">Bugatti La Voiture Noire - $15M</option>
+                <option value="mistral">Bugatti Mistral - $8M</option>
+            </select>
+
+            <label hidden for="3">Car n°3</label>
+            <select name="3" id="3">
+                <option selected disabled value="0">-- Car n°3 --</option>
+                <option value="chiron">Bugatti Chiron - $2M</option>
+                <option value="divo">Bugatti Divo - $5M</option>
+                <option value="lavoiturenoire">Bugatti La Voiture Noire - $15M</option>
+                <option value="mistral">Bugatti Mistral - $8M</option>
+            </select>
+        </fieldset>
+    </form>
+</body>
+<footer>
+    <p>&copy; My Dream Garage 2023</p>
+</footer>
+</html>

@@ -1,0 +1,49 @@
+﻿id;brand;name;country;rarity;horsepower;type;yearStart;yearEnd;fuel;evolvesFrom;evolvesInto;sprite
+1;Lumoire;L26;France;Common;60;Hatchback;1998;2010;Petrol;;2;lumoire_l26.png
+2;Lumoire;L26 Break;France;Uncommon;65;Wagon;2002;2007;Petrol;1;3;lumoire_l26break.png
+3;Lumoire;L26 Sedan;France;Rare;75;Sedan;2005;2012;Petrol;2;;lumoire_l26sedan.png
+4;Bellora;B50;Italy;Common;70;Hatchback;2007;;Petrol;;5;bellora_b50.png
+5;Bellora;B50 Sport;Italy;Uncommon;85;Hatchback;2010;2016;Petrol;4;6;bellora_b50sport.png
+6;Bellora;B50 Electric;Italy;Uncommon;90;Hatchback;2020;;Electric;5;;bellora_b50electric.png
+7;Fenwick;Nova;United States;Common;70;Hatchback;2008;;Petrol;;8;fenwick_nova.png
+8;Fenwick;Nova M;United States;Common;75;Hatchback;2008;;Petrol;7;9;fenwick_novam.png
+9;Fenwick;Nova Trek;United States;Uncommon;90;Hatchback;2018;;Petrol;9;;fenwick_novatrek.png
+10;Lumoire;L26 Plus;France;Common;90;Hatchback;2005;2010;Petrol;;11;lumoire_l26plus.png
+11;Lumoire;L26 Cab;France;Uncommon;110;Cabriolet;2006;2011;Petrol;11;13;lumoire_l26cab.png
+12;Lumoire;L26 R16;France;Rare;138;Hatchback;1999;2007;Petrol;12;;lumoire_l26r16.png
+13;Lumoire;L26 Utility;France;Rare;68;Van;2000;2006;Diesel;;;lumoire_l26utility.png
+14;Lumoire;L26 WR-X;France;Epic;235;Hatchback;1999;2003;Petrol;;;lumoiree_l26wrx.png
+15;Bellora;B50 Long;Italy;Common;95;Minivan;2012;2020;Petrol;;;bellora_b50long.png
+16;Bellora;B50 Xtra;Italy;Common;110;Crossover;2014;2023;Petrol;;;bellora_b50xtra.png
+17;Bellora;B60 Electric;Italy;Uncommon;150;Crossover;2023;;Electric;;;bellora_b60electric.png
+18;Fenwick;Nova Blaze;United States;Uncommon;100;Hatchback;2014;;Petrol;;19;fenwick_novablaze.png
+19;Fenwick;Nova RSX;United States;Rare;200;Hatchback;2005;;Petrol;18;;fenwick_novarsx.png
+20;Fenwick;Falcon;United States;Common;100;Hatchback;1998;2025;Petrol;;21;fenwick_falcon.png
+21;Fenwick;Falcon M;United States;Common;120;Hatchback;1998;2025;Petrol;20;22;fenwick_falconm.png
+22;Fenwick;Falcon S;United States;Uncommon;120;Hatchback;1998;2025;Petrol;21;;fenwick_falcons.png
+23;Fenwick;Falcon Blaze;United States;Uncommon;140;Hatchback;1998;2025;Petrol;;24;fenwick_falconblaze.png
+24;Fenwick;Falcon RSX;United States;Rare;250;Hatchback;2000;2018;Petrol;23;25;fenwick_falconrsx.png
+25;Fenwick;Falcon RTX;United States;Epic;320;Hatchback;2000;2018;Petrol;24;;fenwick_falconrtx.png
+26;Lumoire;L16;France;Common;50;Hatchback;1991;2003;Petrol;;27;lumoire_l16.png
+27;Lumoire;L16 Auto;France;Uncommon;60;Hatchback;1995;2003;Petrol;26;28;lumoire_l16auto.png
+28;Lumoire;L16 Strada;France;Uncommon;90;Hatchback;1997;2003;Petrol;27;;lumoire_l16strada.png
+29;Lumoire;L16 Diesel;France;Common;52;Hatchback;1992;2003;Diesel;;30;lumoire_l16diesel.png
+30;Lumoire;L16 Electric;France;Epic;27;Hatchback;1995;2003;Electric;29;;lumoire_l16electric.png
+31;Lumoire;L16 Vitesse;France;Uncommon;95;Hatchback;1992;1996;Petrol;;32;lumoire_l16vitesse.png
+32;Lumoire;L16 Rally;France;Rare;103;Hatchback;1993;2003;Petrol;31;33;lumoire_l16rally.png
+33;Lumoire;L16 Sport;France;Rare;120;Hatchback;1996;2003;Petrol;32;;lumoire_l16sport.png
+34;Bellora;Bear;Italy;Common;60;Hatchback;2003;;Petrol;;35;bellora_bear.png
+35;Bellora;Bear Nomad;Italy;Uncommon;70;Hatchback;2004;;Petrol;34;36;bellora_bearnomad.png
+36;Bellora;Bear Royale;Italy;Rare;70;Hatchback;2019;2021;Petrol;35;;bellora_bearroyale.png
+37;Cavrelle;C30;France;Common;60;Hatchback;2002;2009;Petrol;;38;cavrelle_c30.png
+38;Cavrelle;C30 S;France;Uncommon;90;Hatchback;2003;2008;Petrol;37;39;cavrelle_c30s.png
+39;Cavrelle;C30 GT;France;Rare;110;Hatchback;2003;2007;Petrol;38;;cavrelle_c30gt.png
+40;Cavrelle;C30 Diesel;France;Common;68;Hatchback;2002;2009;Diesel;;41;cavrelle_c30diesel.png
+41;Cavrelle;C30 Diesel Sport;France;Uncommon;92;Hatchback;2003;2007;Diesel;40;42;cavrelle_c30dieselsport.png
+42;Cavrelle;C30 Multiple;France;Rare;75;Cabriolet;2003;2010;Petrol;41;;cavrelle_c30multiple.png
+43;Cavrelle;Clari;France;Common;50;Hatchback;1996;2003;Petrol;;44;cavrelle_clari.png
+44;Cavrelle;Clari City;France;Common;60;Hatchback;1996;2003;Petrol;43;45;cavrelle_claricity.png
+45;Cavrelle;Clari Flex;France;Uncommon;75;Hatchback;1997;2003;Petrol;44;;cavrelle_clariflex.png
+46;Cavrelle;Clari Sprint;France;Uncommon;90;Hatchback;1997;2003;Petrol;;47;cavrelle_clarisprint.png
+47;Cavrelle;Clari Track;France;Rare;120;Hatchback;1999;2003;Petrol;46;48;cavrelle_claritrack.png
+48;Cavrelle;Clari Rallye;France;Epic;215;Hatchback;2001;2003;Petrol;47;;cavrelle_clarirallye.png
